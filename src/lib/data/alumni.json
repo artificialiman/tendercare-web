@@ -1,5 +1,222 @@
 {
-  "generated_at": null,
-  "note": "Empty on purpose -- the current SS3 cohort hasn't graduated through the roster infrastructure yet. A class only belongs here once tendercare-teacher's run_promotion() (0012_run_promotion.sql) has actually marked them graduated on September 1st, not before. Each class's id_recycle_eligible_on is exactly one year after graduated_on. A matching recycling job reclaims that class's IDs into the incoming JSS1 class once id_recycle_eligible_on has passed, so dormant alumni records don't tie down valid IDs forever.",
-  "classes": {}
+  "generated_at": "2026-10-27",
+  "note": "Class of 2026 (SS3 of the 2025/2026 session) was passed to the archive after the September 1, 2026 promotion. Each alumnus links to a frozen copy of their result under the portal's /archive/class-of-2026/ path -- namespaced by graduation year so it can never collide with a student ID that is later recycled (id_recycle_eligible_on is one year after graduated_on).",
+  "classes": {
+    "2026": {
+      "graduated_on": "2026-09-01",
+      "id_recycle_eligible_on": "2027-09-01",
+      "alumni": [
+        {
+          "name": "Abdul Majeed Quadri",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-357.html"
+        },
+        {
+          "name": "Abdul Razak Kehinde",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-358.html"
+        },
+        {
+          "name": "Abuh God's Power",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-359.html"
+        },
+        {
+          "name": "Adebayo David",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-360.html"
+        },
+        {
+          "name": "Adeniran Moses",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-361.html"
+        },
+        {
+          "name": "Adesanya Emmanuel",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-362.html"
+        },
+        {
+          "name": "Adisa Fathia",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-363.html"
+        },
+        {
+          "name": "Ajibola Roheemot",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-364.html"
+        },
+        {
+          "name": "Amos Wisdom",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-365.html"
+        },
+        {
+          "name": "Asiemor Divine",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-366.html"
+        },
+        {
+          "name": "Enemali Ojotoeba",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-367.html"
+        },
+        {
+          "name": "Falope Darasimi",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-368.html"
+        },
+        {
+          "name": "Famakinwa Akorede",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-369.html"
+        },
+        {
+          "name": "Folorunsho Petra",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-370.html"
+        },
+        {
+          "name": "Muritala Rashidat",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-371.html"
+        },
+        {
+          "name": "Olalere Aishat",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-372.html"
+        },
+        {
+          "name": "Oyekan Emmanuel",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-373.html"
+        },
+        {
+          "name": "Sowole Azeem",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-374.html"
+        },
+        {
+          "name": "Tujiki David",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-375.html"
+        },
+        {
+          "name": "Yakubu Happiness",
+          "arm": "Actuarial",
+          "results_path": "/archive/class-of-2026/TCH-2025-376.html"
+        },
+        {
+          "name": "Angel",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-335.html"
+        },
+        {
+          "name": "Bamise",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-336.html"
+        },
+        {
+          "name": "Bright",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-337.html"
+        },
+        {
+          "name": "Dorcas",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-338.html"
+        },
+        {
+          "name": "Enoch",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-339.html"
+        },
+        {
+          "name": "Famous",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-340.html"
+        },
+        {
+          "name": "Fauziyyah",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-341.html"
+        },
+        {
+          "name": "Fawaz",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-342.html"
+        },
+        {
+          "name": "Fiyin",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-343.html"
+        },
+        {
+          "name": "Habitat",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-344.html"
+        },
+        {
+          "name": "Kaosara",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-345.html"
+        },
+        {
+          "name": "Khadija",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-346.html"
+        },
+        {
+          "name": "Mercy",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-347.html"
+        },
+        {
+          "name": "Michael",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-348.html"
+        },
+        {
+          "name": "Moyin",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-349.html"
+        },
+        {
+          "name": "Prosper",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-350.html"
+        },
+        {
+          "name": "Rita",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-351.html"
+        },
+        {
+          "name": "Rokibat",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-352.html"
+        },
+        {
+          "name": "Samuel",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-353.html"
+        },
+        {
+          "name": "Taiwo",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-354.html"
+        },
+        {
+          "name": "Temi",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-355.html"
+        },
+        {
+          "name": "Zainab",
+          "arm": "Science",
+          "results_path": "/archive/class-of-2026/TCH-2025-356.html"
+        }
+      ]
+    }
+  }
 }

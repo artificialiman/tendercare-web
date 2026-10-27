@@ -4,8 +4,9 @@
 	import Footer from '$lib/components/Footer.svelte';
 	import { animateOnScroll } from '$lib/actions/scrollFx';
 	import alumniData from '$lib/data/alumni.json';
+	import { PORTAL_URL } from '$lib/config';
 
-	type AlumniClass = { graduated_on: string; id_recycle_eligible_on: string; alumni: { name: string; arm: string }[] };
+	type AlumniClass = { graduated_on: string; id_recycle_eligible_on: string; alumni: { name: string; arm: string; results_path?: string }[] };
 	const classes = alumniData.classes as Record<string, AlumniClass>;
 	const years = Object.keys(classes).sort((a, b) => Number(b) - Number(a));
 </script>
@@ -47,10 +48,13 @@
 				<a href="{base}/yearbook/" class="btn btn--ghost">View Yearbook →</a>
 			</div>
 			<div class="grid grid--3" data-stagger>
-				{#each cls.alumni as person (person.name)}
+				{#each cls.alumni as person (person.results_path ?? person.name)}
 					<div use:animateOnScroll class="alumni-card" data-animate="fade-up">
 						<span class="alumni-card__name">{person.name}</span>
 						<span class="alumni-card__arm">{person.arm}</span>
+						{#if person.results_path}
+							<a class="alumni-card__results" href="{PORTAL_URL}{person.results_path}">View results →</a>
+						{/if}
 					</div>
 				{/each}
 			</div>
@@ -73,6 +77,16 @@
 		font-family: var(--font-serif);
 		font-size: var(--text-lg);
 		color: var(--color-ink);
+	}
+	.alumni-card__results {
+		font-family: var(--font-sans);
+		font-size: var(--text-sm);
+		color: var(--color-purple-deep);
+		text-decoration: none;
+		margin-top: var(--space-2);
+	}
+	.alumni-card__results:hover {
+		text-decoration: underline;
 	}
 	.alumni-card__arm {
 		font-family: var(--font-sans);
