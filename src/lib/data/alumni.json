@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-10-28",
+  "generated_at": "2026-12-08",
   "note": "Class of 2026 (SS3 of the 2025/2026 session) was passed to the archive after the September 1, 2026 promotion. Each alumnus links to a frozen copy of their result under the portal's /archive/class-of-2026/ path -- namespaced by graduation year so it can never collide with a student ID that is later recycled (id_recycle_eligible_on is one year after graduated_on).",
   "classes": {
     "2026": {
