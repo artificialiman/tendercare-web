@@ -7,9 +7,10 @@
  * one place to update once those apps have real deploy URLs, instead of
  * hardcoded hrefs scattered across every page.
  *
- * TODO: replace with the real deployed URL once tendercare-portal exists.
+ * The portal's own address (on grantappai.online, not the shared vercel.app
+ * address some Nigerian networks time out on).
  * Until then this points at a relative path that will 404 — intentionally
  * visible rather than silently broken.
  */
-export const PORTAL_URL = 'https://TODO-tendercare-portal-not-deployed-yet.example';
+export const PORTAL_URL = 'https://tendercare.grantappai.online';
 export const TEACHER_URL = 'https://TODO-tendercare-teacher-not-deployed-yet.example';

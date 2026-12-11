@@ -38,7 +38,7 @@
       </p>
       <div class="bursary__hero-cta" style="animation:fadeUp 0.8s var(--ease-out) 0.9s both;">
         <a href="{base}/about/" class="btn btn--primary">Discover the School</a>
-        <a href="{PORTAL_URL}/student-portal/" class="btn btn--ghost">Check Result</a>
+        <a href="{PORTAL_URL}/" class="btn btn--ghost">Check Result</a>
       </div>
     </div>
   </section>
@@ -229,7 +229,7 @@
       </div>
 
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-4);margin-top:var(--space-6);" data-stagger>
-        <a use:animateOnScroll href="{PORTAL_URL}/student-portal/" style="text-decoration:none;" data-animate="fade-up">
+        <a use:animateOnScroll href="{PORTAL_URL}/" style="text-decoration:none;" data-animate="fade-up">
           <div style="background:var(--color-purple);border-radius:var(--radius-lg);padding:var(--space-8) var(--space-6);display:flex;flex-direction:column;justify-content:space-between;min-height:140px;position:relative;overflow:hidden;">
             <span style="font-family:var(--font-display);font-size:var(--text-3xl);color:var(--color-lemon);letter-spacing:0.05em;line-height:1;">STUDENT<br>PORTAL</span>
             <span style="font-family:var(--font-sans);font-size:var(--text-xs);letter-spacing:var(--tracking-widest);text-transform:uppercase;color:rgba(255,255,255,0.45);margin-top:var(--space-4);">Check your results →</span>
