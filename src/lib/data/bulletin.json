@@ -1,0 +1,4 @@
+{
+	"_about": "School notices for the Bulletin page. Written by the admin app's Bulletin page (tendercare-admin), one entry per notice, newest first. A photo lives at static/img/bulletin/<id>.jpg, resized in the office's browser before upload. No database.",
+	"posts": []
+}

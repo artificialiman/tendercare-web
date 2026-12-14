@@ -15,6 +15,7 @@
 			<div>
 				<p class="site-footer__heading">Pages</p>
 				<a href="{base}/" class="site-footer__link">Home</a>
+				<a href="{base}/bulletin/" class="site-footer__link">Bulletin</a>
 				<a href="{base}/sports/" class="site-footer__link">Sports Festival</a>
 				<a href="{base}/yearbook/" class="site-footer__link">Yearbook</a>
 				<a href="{base}/awards/" class="site-footer__link">Awards</a>

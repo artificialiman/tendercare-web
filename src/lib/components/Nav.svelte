@@ -3,7 +3,7 @@
 	import Crest from '$lib/components/Crest.svelte';
 
 	interface Props {
-		current?: 'home' | 'sports' | 'yearbook' | 'awards' | 'feed' | 'about' | 'alumni';
+		current?: 'home' | 'bulletin' | 'sports' | 'yearbook' | 'awards' | 'feed' | 'about' | 'alumni';
 		transparent?: boolean;
 		light?: boolean;
 	}
@@ -11,6 +11,7 @@
 
 	const links = [
 		{ id: 'home', href: `${base}/`, label: 'Home' },
+		{ id: 'bulletin', href: `${base}/bulletin/`, label: 'Bulletin' },
 		{ id: 'sports', href: `${base}/sports/`, label: 'Sports' },
 		{ id: 'yearbook', href: `${base}/yearbook/`, label: 'Yearbook' },
 		{ id: 'awards', href: `${base}/awards/`, label: 'Awards' },
